@@ -1,12 +1,8 @@
-# Scroll Wheel Movement Speed Control 1.3.1
+# Scroll Wheel Movement Speed Control
 
-Scroll up to speed up or down to slow down in GTA VI Story Mode. Ten steps take you from a slow walk through a brisk walk, jog and run to a full sprint. Hold your usual sprint key to sprint immediately where the game allows it. Release it to return to your chosen pace.
+Choose your pace with the mouse wheel in GTA VI Story Mode. Scroll up to speed up or down to slow down. Ten steps take you from a very slow walk through a brisk walk, jog and run to a full sprint.
 
-## What changed in 1.3.1
-
-- Keep adjusting your pace in mission areas while you have normal control.
-- Addressed a possible cause of getting stuck walking after combat, even with a full speed bar.
-- Improved detection of the speed bar shortcut and fixed missed scroll adjustments when reversing direction at either end of the range.
+Hold your usual sprint key to sprint immediately where the game allows it. Release it to return to your chosen pace.
 
 ## Rebindable speed bar • Default `]`
 
@@ -75,22 +71,4 @@ No configuration edits are required to upgrade from 1.3.0 or earlier. To customi
 
 Close the game and restore the DLL and INI you backed up together. If returning to 1.2.1 manually, remove unrestricted_movement from the INI. Re-enable any previous sprint mod only after removing this version. An official TrueKeys update can replace this custom DLL. Check compatibility before updating.
 
-# What's New in 1.3.1
-
-## New Features
-
-- Added indoor sprinting, allowing you to walk, jog, run and sprint inside buildings.
-- Expanded movement freedom in normally restricted areas, such as the player's home and surrounding property.
-- Added optional unrestricted movement, enabled by default.
-- Added safeguards to preserve intended movement restrictions during missions and scripted interactions.
-
-## Bug Fixes & Improvements
-
-- Fixed an issue where entering highlighted mission areas could disable scroll-controlled movement.
-- Addressed a potential cause of getting stuck walking after entering combat.
-- Fixed an issue preventing sprint assistance while unarmed.
-- Improved movement recovery following temporary interruptions to character movement.
-- Improved detection of the HUD toggle key across different keyboard layouts.
-- Fixed missed scroll inputs when changing direction at minimum or maximum speed.
-- Improved consistency and accuracy across all ten movement speeds.
-- Improved transitions between walking, aiming, scripted interactions and vehicles.
+[View the changelog](CHANGELOG.md)
