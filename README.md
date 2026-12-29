@@ -38,7 +38,7 @@ Based on FiveNine’s TrueKeys 0.6.3 and inspired by Juliet G’s Scroll Wheel M
 2. Open the game folder containing game_scarlett_master.exe. Check that amd_fidelityfx_loader_xbox_original.dll is present. If missing, complete the official TrueKeys installation first.
 3. Back up amd_fidelityfx_loader_xbox.dll and truekeys.ini outside the game folder. When upgrading from an earlier version, keep your original backup too. Disable Simple Indoor Sprint or similar sprint overrides to avoid conflicts.
 4. Extract Scroll-Wheel-Walk-1.3.1.zip. Copy ONLY amd_fidelityfx_loader_xbox.dll into the game folder, replacing the file of the same name. Leave the _original.dll and your existing configuration alone. Source.zip is for developers.
-5. Launch Story Mode. Select Run in the game’s movement settings for the full pace range. Scroll while moving on foot. Press `]` to toggle the indicator. You can rebind it below.
+5. Launch Story Mode. Scroll while moving on foot. Press `]` to toggle the indicator. You can rebind it below.
 
 **No need to unbind weapon scrolling.** While adjusting pace or throttle, the mod handles the wheel automatically. Use your weapon wheel (Tab by default) to switch weapons.
 
