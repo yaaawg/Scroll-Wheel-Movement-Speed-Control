@@ -1,55 +1,96 @@
-Scroll Wheel Movement Speed Control
+# Scroll Wheel Movement Speed Control 1.3.1
 
-Choose your pace with the mouse wheel in GTA VI Story Mode. Scroll up to speed up or down to slow down. Ten steps take you from a very slow walk through a brisk walk, jog and run to a full sprint.
+Scroll up to speed up or down to slow down in GTA VI Story Mode. Ten steps take you from a slow walk through a brisk walk, jog and run to a full sprint. Hold your usual sprint key to sprint immediately where the game allows it. Release it to return to your chosen pace.
 
-Hold your usual sprint key to sprint immediately from any pace. Release it to return to your selected speed.
+## What changed in 1.3.1
 
-Press ] (right square bracket) on foot to toggle the subtle speed bar. It appears for 1.2 seconds when you change pace.
+- Keep adjusting your pace in mission areas while you have normal control.
+- Addressed a possible cause of getting stuck walking after combat, even with a full speed bar.
+- Improved detection of the speed bar shortcut and fixed missed scroll adjustments when reversing direction at either end of the range.
 
-During ordinary on-foot keyboard play, scrolling replaces weapon cycling. Use your weapon wheel to switch weapons. Aim, phone and menus keep their usual wheel functions.
+## Rebindable speed bar • Default `]`
 
-Optional vehicle throttle in 1.2.1
+**Press `]` (right square bracket) to toggle the speed bar.** The bar appears for 1.2 seconds when you scroll. Press once to hide it, scroll to check, and press again to show it. Walking and driving have separate visibility settings.
 
-Vehicle control is off by default. To enable it, add scroll_vehicle = on under [options] in truekeys.ini. – Recommended!
+**Want another key?** Open `truekeys.ini` in the game folder. Under the existing `[options]` heading, add or edit one line. For example, use `walk_meter_key = F8` or `walk_meter_key = P` if that key is free. To restore `]`, use `walk_meter_key = RBracket`.
 
-While driving, scroll down for less power or up for more, with or without holding the accelerator. Your usual accelerator or pedal key (normally W) applies the selected power. Ten levels range from 10% to 100%, with a short smooth transition between levels. Release the accelerator to coast. With vehicle control enabled, the wheel adjusts throttle during ordinary driving. Radio, aiming and menus retain their wheel controls. Press ] while driving to toggle the vehicle bar independently.
+## Indoor sprinting and missions
 
-The setting starts at full power each session and is shared between supported vehicles. It scales your existing throttle input, including any Trigger Pressure adjustment. Actual speed still depends on gearing, terrain and momentum.
+Sprint assistance is on by default. It covers interiors and outdoor areas such as safe-house decks. Set `unrestricted_movement = off` under `[options]` to turn it off.
 
-Designed for cars, motorcycles, bicycles and boats. Aircraft and passenger controls are unchanged. The walking and vehicle features, including adjusting throttle while coasting in 1.2.1, have been tested in game. Some specific vehicle types tested were not recorded. Pedal and rowing actions may behave like buttons on some vehicles.
+During detected missions the mod uses normal movement inputs and releases its speed limits and indoor sprint assistance. On-foot adjustment pauses when aiming, entering vehicles or using detected scripted interactions. The game can still limit your speed during combat and story sequences. The bars show your selected pace. Actual sprint speed can vary by location.
 
-Walking improvements since 1.0.0
+## Optional vehicle throttle
 
-– Fixed the jump from walking straight to sprinting when scrolling up. You can reach jog and run without sprinting first.
-– Expanded the speed range from eight to ten steps. Changes between walking and running speeds ease over 140 ms in either direction.
-– Start at step four, a walking pace. The last step uses the game’s sprint action.
+Vehicle control is **off by default**. Add `scroll_vehicle = on` under `[options]` for cars, motorcycles, bicycles and boats. Scroll to select 10% to 100% throttle even while coasting. Hold W or your usual accelerator to apply it. Release to coast.
 
-Compatibility
+Throttle starts at full power each session. Aircraft and passenger controls are excluded. Brake, reverse and boost bindings stay unchanged.
 
-Requires an existing TrueKeys 0.6.3 FidelityFX stand-in installation. The walking feature was play-tested in 1.1.0 on Windows x64 with GTA VI 1.0.2.1 and VODKA 0.9.2. Use only with this game build. Other runners are untested. VISE and ViceHook are optional.
+During ordinary movement, scrolling replaces weapon cycling on foot and, if enabled, while driving. You don’t need to unbind scrolling. Use the weapon wheel (Tab by default in TrueKeys) to switch weapons. Aiming, phone, menus and radio keep their usual scroll functions.
 
-This modified TrueKeys runtime also scales the Trigger Pressure display to 67%. It replaces any other custom version of the same DLL. The game’s movement settings and scripted restrictions may affect speed.
+## Compatibility and credits
 
-Based on FiveNine’s TrueKeys 0.6.3 and inspired by Juliet G’s Scroll Wheel Movement Speed Control for Red Dead Redemption 2.
+For Windows x64, GTA VI 1.0.2.1 and TrueKeys 0.6.3 in FidelityFX stand-in mode. No VISE, ViceHook or Simple Indoor Sprint required. This modified TrueKeys runtime also scales the Trigger Pressure display to 67%.
 
-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Based on FiveNine’s TrueKeys 0.6.3 and inspired by Juliet G’s Scroll Wheel Movement Speed Control for Red Dead Redemption 2. Developed by yaaawg with AI assistance. Released under GPL-3.0-only. Each download includes the corresponding source in Source.zip and build instructions in BUILD.md inside it.
 
-Installation
+# Installation
 
-1. Close GTA VI and confirm game version 1.0.2.1. Install or verify TrueKeys 0.6.3 using the official release at https://github.com/FiveNine/truekeys/releases/tag/v0.6.3.
-2. Find the game folder containing game_scarlett_master.exe. Confirm that TrueKeys is already working and that amd_fidelityfx_loader_xbox_original.dll is present. If it is missing, stop and complete the official TrueKeys setup first.
-3. Back up the current amd_fidelityfx_loader_xbox.dll somewhere outside the game and runner folders.
-4. Copy the supplied amd_fidelityfx_loader_xbox.dll into the game folder and replace only the file with the same name. Keep the _original.dll and your current truekeys.ini.
-5. Launch Story Mode as usual. The mod starts at step 4 of 10. Scroll while on foot to change it.
+1. Close GTA VI. Confirm game build 1.0.2.1 and a working TrueKeys 0.6.3 FidelityFX stand-in installation. Official release https://github.com/FiveNine/truekeys/releases/tag/v0.6.3
+2. Open the game folder containing game_scarlett_master.exe. Check that amd_fidelityfx_loader_xbox_original.dll is present. If missing, complete the official TrueKeys installation first.
+3. Back up amd_fidelityfx_loader_xbox.dll and truekeys.ini outside the game folder. When upgrading from an earlier version, keep your original backup too. Disable Simple Indoor Sprint or similar sprint overrides to avoid conflicts.
+4. Extract Scroll-Wheel-Walk-1.3.1.zip. Copy ONLY amd_fidelityfx_loader_xbox.dll into the game folder, replacing the file of the same name. Leave the _original.dll and your existing configuration alone. Source.zip is for developers.
+5. Launch Story Mode. Select Run in the game’s movement settings for the full pace range. Scroll while moving on foot. Press `]` to toggle the indicator. You can rebind it below.
 
-To restore your previous setup, close the game and remove any options added for this version and put back the DLL from step 3. An official TrueKeys update may replace this mod’s DLL. Only use a build made for your TrueKeys and game version.
+**No need to unbind weapon scrolling.** While adjusting pace or throttle, the mod handles the wheel automatically. Use your weapon wheel (Tab by default) to switch weapons.
 
-Optional settings
+## Rebind the speed bar • Default `]`
 
-Edit the existing [options] section in truekeys.ini. Add or change only the lines you need.
+**No edit is needed for `]` (right square bracket).** To change the shortcut for both walking and driving, close the game and open the game folder’s `truekeys.ini` in a text editor.
 
-– scroll_vehicle = on enables vehicle throttle adjustment. Set it to off or omit it to keep the default vehicle controls.
-– scroll_walk = off disables on-foot scroll control independently.
-– walk_meter_key = RBracket sets the HUD toggle key for both modes. Leave the value empty to remove the shortcut.
+1. Find the existing `[options]` section. Keep your other settings.
+2. Find `walk_meter_key` or add it below that heading. Use only one entry. For F8, your existing section should include the following line. Do not add a second [options] heading.
 
-With vehicle control enabled, scroll to select throttle
+```ini
+[options]
+walk_meter_key = F8
+```
+
+3. Replace `F8` with another unused TrueKeys key name, such as `P`, if preferred. Save the file and launch the game.
+4. Scroll to show the bar, press the new key once, then scroll again. The bar should stay hidden. Press again to bring it back.
+
+To restore **`]`**, set `walk_meter_key = RBracket` or remove the line. To unbind the shortcut, leave the value empty with `walk_meter_key =`.
+
+The bar starts enabled and fades after 1.2 seconds. Toggle it separately on foot and while driving with vehicle control enabled. Trigger Pressure has its own display.
+
+## Other settings
+
+No configuration edits are required to upgrade from 1.3.0 or earlier. To customise the mod, edit the existing [options] section of the game-folder truekeys.ini with the game closed. Change existing entries instead of duplicating them.
+
+- unrestricted_movement = off disables sprint assistance while keeping scroll pacing. The default is on. Mission safeguards still apply.
+- scroll_vehicle = on enables vehicle throttle control. The default is off. Scroll with or without W held, then hold your accelerator to apply the selected level.
+- scroll_walk = off disables on-foot scroll control and sprint assistance independently of vehicle throttle.
+
+## Rollback
+
+Close the game and restore the DLL and INI you backed up together. If returning to 1.2.1 manually, remove unrestricted_movement from the INI. Re-enable any previous sprint mod only after removing this version. An official TrueKeys update can replace this custom DLL. Check compatibility before updating.
+
+# What's New in 1.3.1
+
+## New Features
+
+- Added indoor sprinting, allowing you to walk, jog, run and sprint inside buildings.
+- Expanded movement freedom in normally restricted areas, such as the player's home and surrounding property.
+- Added optional unrestricted movement, enabled by default.
+- Added safeguards to preserve intended movement restrictions during missions and scripted interactions.
+
+## Bug Fixes & Improvements
+
+- Fixed an issue where entering highlighted mission areas could disable scroll-controlled movement.
+- Addressed a potential cause of getting stuck walking after entering combat.
+- Fixed an issue preventing sprint assistance while unarmed.
+- Improved movement recovery following temporary interruptions to character movement.
+- Improved detection of the HUD toggle key across different keyboard layouts.
+- Fixed missed scroll inputs when changing direction at minimum or maximum speed.
+- Improved consistency and accuracy across all ten movement speeds.
+- Improved transitions between walking, aiming, scripted interactions and vehicles.
