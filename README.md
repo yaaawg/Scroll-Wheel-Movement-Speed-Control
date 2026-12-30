@@ -4,6 +4,8 @@ Choose your pace with the mouse wheel in GTA VI Story Mode. Scroll up to speed u
 
 **[Download Scroll Wheel Movement Speed Control v1.3.1 (ZIP)](https://github.com/yaaawg/Scroll-Wheel-Movement-Speed-Control/raw/refs/heads/main/Scroll-Wheel-Walk-1.3.1.zip)**
 
+![Scroll Wheel Movement Speed Control for GTA VI with instant sprint, optional vehicle throttle and a toggleable HUD](cover.png)
+
 Hold your usual sprint key to sprint immediately where the game allows it. Release it to return to your chosen pace.
 
 ## Rebindable speed bar • Default `]`
