@@ -2,7 +2,9 @@
 
 Choose your pace with the mouse wheel in GTA VI Story Mode. Scroll up to speed up or down to slow down. Ten steps take you from a very slow walk through a brisk walk, jog and run to a full sprint.
 
-**[Download Scroll Wheel Movement Speed Control v1.3.1 (ZIP)](https://github.com/yaaawg/Scroll-Wheel-Movement-Speed-Control/raw/refs/heads/main/Scroll-Wheel-Walk-1.3.1.zip)**
+**[Download Scroll Wheel Movement Speed Control v1.3.2 (ZIP)](https://github.com/yaaawg/Scroll-Wheel-Movement-Speed-Control/raw/refs/heads/main/Scroll-Wheel-Walk-1.3.2-Multi-Port.zip)**
+
+**Main build:** VODKA 0.9.2 with TrueKeys 0.6.3. The ZIP includes separate experimental instructions for vodka-continued and larp-more-better, plus source builds for Darner and Suspect Native.
 
 ![Scroll Wheel Movement Speed Control for GTA VI with instant sprint, optional vehicle throttle and a toggleable HUD](cover.png)
 
@@ -10,7 +12,7 @@ Hold your usual sprint key to sprint immediately where the game allows it. Relea
 
 ## Rebindable speed bar • Default `]`
 
-**Press `]` (right square bracket) to toggle the speed bar.** The bar appears for 1.2 seconds when you scroll. Press once to hide it, scroll to check, and press again to show it. Walking and driving have separate visibility settings.
+**Press `]` (right square bracket) to toggle the speed bar.** The bar appears for 1.2 seconds when you scroll. Press once to hide it, scroll to check, and press again to show it. The same shortcut controls both bars independently. To hide both, press it once on foot and once while driving with vehicle throttle enabled.
 
 **Want another key?** Open `truekeys.ini` in the game folder. Under the existing `[options]` heading, add or edit one line. For example, use `walk_meter_key = F8` or `walk_meter_key = P` if that key is free. To restore `]`, use `walk_meter_key = RBracket`.
 
@@ -39,7 +41,7 @@ Based on FiveNine’s TrueKeys 0.6.3 and inspired by Juliet G’s Scroll Wheel M
 1. Close GTA VI. Confirm game build 1.0.2.1 and a working TrueKeys 0.6.3 FidelityFX stand-in installation. Official release https://github.com/FiveNine/truekeys/releases/tag/v0.6.3
 2. Open the game folder containing game_scarlett_master.exe. Check that amd_fidelityfx_loader_xbox_original.dll is present. If missing, complete the official TrueKeys installation first.
 3. Back up amd_fidelityfx_loader_xbox.dll and truekeys.ini outside the game folder. When upgrading from an earlier version, keep your original backup too. Disable Simple Indoor Sprint or similar sprint overrides to avoid conflicts.
-4. Extract Scroll-Wheel-Walk-1.3.1.zip. Copy ONLY amd_fidelityfx_loader_xbox.dll into the game folder, replacing the file of the same name. Leave the _original.dll and your existing configuration alone. Source.zip is for developers.
+4. For VODKA, open the `VODKA` folder in the multi-port ZIP and extract the ZIP inside it. Copy ONLY amd_fidelityfx_loader_xbox.dll into the game folder, replacing the file of the same name. Leave the _original.dll and your existing configuration alone. Source.zip is for developers.
 5. Launch Story Mode. Scroll while moving on foot. Press `]` to toggle the indicator. You can rebind it below.
 
 **No need to unbind weapon scrolling.** While adjusting pace or throttle, the mod handles the wheel automatically. Use your weapon wheel (Tab by default) to switch weapons.
@@ -75,4 +77,4 @@ No configuration edits are required to upgrade from 1.3.0 or earlier. To customi
 
 Close the game and restore the DLL and INI you backed up together. If returning to 1.2.1 manually, remove unrestricted_movement from the INI. Re-enable any previous sprint mod only after removing this version. An official TrueKeys update can replace this custom DLL. Check compatibility before updating.
 
-[View the changelog](CHANGELOG.md)
+[1.3.2 changelog](CHANGELOG-1.3.2.md) · [Earlier changelog](CHANGELOG.md)
